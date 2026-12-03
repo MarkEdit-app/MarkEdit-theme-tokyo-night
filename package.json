@@ -1,6 +1,6 @@
 {
   "name": "markedit-theme-tokyo-night",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "description": "Tokyo Night theme for MarkEdit.",
   "scripts": {
     "build": "vite build",
